@@ -7,6 +7,8 @@
 
 pub mod config;
 pub mod encoder;
+pub mod decoder;
 
 pub use config::WhisperConfig;
 pub use encoder::WhisperEncoder;
+pub use decoder::WhisperDecoder;
